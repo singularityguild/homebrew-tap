@@ -18,6 +18,6 @@ cask "parole" do
 
   caveats <<~EOS
     Parole for Mac is free for 48 hours, then needs a licence from https://parole.sh.
-    The open-source CLI is a separate formula: brew install singularityguild/tap/parole
+    The open-source CLI is a separate formula: brew install --formula singularityguild/tap/parole
   EOS
 end
