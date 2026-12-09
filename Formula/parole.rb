@@ -2,7 +2,7 @@ class Parole < Formula
   desc "Keeps real API keys away from AI coding agents"
   homepage "https://parole.sh"
   url "https://github.com/singularityguild/parole/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "491ceb85a8645a323eec8819bc71cdc5e0318d6602fff225ec2b627bf785a7b6"
+  sha256 "55dd71f52ec7de26b20c37a3f7e121c076495d3ec762e9d1c9ae9260c35bae5b"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/singularityguild/parole.git", branch: "main"
 
