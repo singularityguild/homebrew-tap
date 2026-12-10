@@ -1,6 +1,6 @@
 cask "parole" do
-  version "0.3.0"
-  sha256 "3f85f5d2ad49a10956fadf5f5520f725d15c2e2e8ea577d21063da60340531f3"
+  version "0.4.0"
+  sha256 "508766795d017cc52b98bcc1b293c248334fd52061f95b6b4b313d3150d7fd37"
 
   url "https://parole.sh/download/Parole-#{version}-macOS-arm64.dmg"
   name "Parole"
